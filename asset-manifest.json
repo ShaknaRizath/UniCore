@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/UniCore/static/css/main.735cc48c.css",
+    "main.js": "/UniCore/static/js/main.66aead21.js",
+    "static/js/239.e39fb35b.chunk.js": "/UniCore/static/js/239.e39fb35b.chunk.js",
+    "static/js/977.240addac.chunk.js": "/UniCore/static/js/977.240addac.chunk.js",
+    "static/js/455.5662aab8.chunk.js": "/UniCore/static/js/455.5662aab8.chunk.js",
+    "static/js/453.03346f77.chunk.js": "/UniCore/static/js/453.03346f77.chunk.js",
+    "index.html": "/UniCore/index.html",
+    "main.735cc48c.css.map": "/UniCore/static/css/main.735cc48c.css.map",
+    "main.66aead21.js.map": "/UniCore/static/js/main.66aead21.js.map",
+    "239.e39fb35b.chunk.js.map": "/UniCore/static/js/239.e39fb35b.chunk.js.map",
+    "977.240addac.chunk.js.map": "/UniCore/static/js/977.240addac.chunk.js.map",
+    "455.5662aab8.chunk.js.map": "/UniCore/static/js/455.5662aab8.chunk.js.map",
+    "453.03346f77.chunk.js.map": "/UniCore/static/js/453.03346f77.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.735cc48c.css",
+    "static/js/main.66aead21.js"
+  ]
+}
