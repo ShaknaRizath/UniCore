@@ -99,7 +99,7 @@ api.interceptors.response.use(
     if (error.response?.status === 401 && !error.config?.url?.includes('/auth/login')) {
       localStorage.removeItem('token');
       localStorage.removeItem('user');
-      window.location.href = '/login';
+      window.location.href = `${process.env.PUBLIC_URL}/login`;
     }
     
     return Promise.reject(error);

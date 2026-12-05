@@ -2,6 +2,10 @@
 
 UniCore is a full-stack web application that brings everyday student services into one place: accommodation, food ordering, education programs and study tools. It was built as a university group project by a team of four (February to April 2026).
 
+**Live demo (frontend only):** https://shaknarizath.github.io/UniCore/
+
+The demo shows the interface. Login and data features need the backend and database, which are not hosted.
+
 ## My Contribution
 
 I worked as a full-stack developer, mainly on the **accommodation module**:

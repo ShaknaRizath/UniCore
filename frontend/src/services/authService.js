@@ -30,7 +30,7 @@ const authService = {
   logout: () => {
     localStorage.removeItem('token');
     localStorage.removeItem('user');
-    window.location.href = '/login';
+    window.location.href = `${process.env.PUBLIC_URL}/login`;
   },
 
   // Get current user

@@ -24,6 +24,7 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "deploy": "PUBLIC_URL=/UniCore react-scripts build && cp build/index.html build/404.html && npx --yes gh-pages -d build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },

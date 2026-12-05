@@ -57,7 +57,7 @@ function App() {
       <AuthProvider>
         <CartProvider>
           <NotificationProvider>
-            <Router>
+            <Router basename={process.env.PUBLIC_URL}>
               <div className="min-h-screen bg-background dark:bg-background-dark transition-colors duration-200">
                 <Routes>
                   {/* Public Routes */}
